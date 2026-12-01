@@ -1,3 +1,4 @@
+import UnderDevelopment from "@/components/under-development";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -42,6 +43,12 @@ export const metadata: Metadata = {
   },
 };
 
+// Section temporarily disabled. To re-enable, return <>{children}</> again.
 export default function Page({ children }: { children: React.ReactNode }) {
-  return <>{children}</>;
+  return (
+    <UnderDevelopment
+      title="Accreditations"
+      description="We are updating this section with the latest details on our accreditations and awarding bodies. Please check back soon."
+    />
+  );
 }

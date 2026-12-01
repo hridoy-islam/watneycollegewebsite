@@ -16,6 +16,33 @@ import Link from "next/link";
 import Image from "next/image";
 
 export default function Footer() {
+  // Only these Quick Links are clickable; all others are shown as plain text.
+  const activeLinks = ["VLE", "Prospectus 2026/27"];
+
+  const renderLink = (link: { name: string; href: string; external?: boolean }) => {
+    if (!activeLinks.includes(link.name)) {
+      return (
+        <span aria-disabled="true" className="text-white cursor-default">
+          {link.name}
+        </span>
+      );
+    }
+    return link.external ? (
+      <a
+        href={link.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="text-white transition-colors duration-200"
+      >
+        {link.name}
+      </a>
+    ) : (
+      <Link href={link.href} className="text-white transition-colors duration-200">
+        {link.name}
+      </Link>
+    );
+  };
+
   const academicLinks = [
     { name: "Policies", href: "/policies" },
     {
@@ -118,25 +145,7 @@ export default function Footer() {
             <h3 className="text-lg font-bold text-white mb-6">Quick Links</h3>
             <ul className="space-y-3">
               {academicLinks.map((link) => (
-                <li key={link.name}>
-                  {link.external ? (
-                    <a
-                      href={link.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-white transition-colors duration-200"
-                    >
-                      {link.name}
-                    </a>
-                  ) : (
-                    <Link
-                      href={link.href}
-                      className="text-white transition-colors duration-200"
-                    >
-                      {link.name}
-                    </Link>
-                  )}
-                </li>
+                <li key={link.name}>{renderLink(link)}</li>
               ))}
             </ul>
           </div>
@@ -146,14 +155,7 @@ export default function Footer() {
             <h3 className="text-lg font-bold text-white mb-6">Quick Links</h3>
             <ul className="space-y-3">
               {campusLinks.map((link) => (
-                <li key={link.name}>
-                  <Link
-                    href={link.href}
-                    className="text-white transition-colors duration-200"
-                  >
-                    {link.name}
-                  </Link>
-                </li>
+                <li key={link.name}>{renderLink(link)}</li>
               ))}
             </ul>
           </div>
