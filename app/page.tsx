@@ -741,8 +741,7 @@ export default function page() {
                 <span className="text-gradient-watney">Students Say</span>
               </h2>
               <p className="text-xl text-black  mx-auto">
-                Hear from our successful graduates who have achieved their
-                educational dreams with our support and guidance.
+                Hear from our successful graduates of Watney College London, our main UK campus, who have achieved their academic and professional aspirations through our commitment to quality education, personalised support, and academic guidance.
               </p>
             </div>
 

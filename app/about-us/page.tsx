@@ -149,11 +149,7 @@ export default function AboutPage() {
                 </span>
               </h2>
               <p className="text-black text-lg mx-auto max-w-4xl">
-                Watney College Dubai is committed to quality education and
-                responsible institutional partnerships. Details of awarding
-                organisations and approved qualifications are provided only
-                where the relevant arrangements and approvals apply to the Dubai
-                campus.
+                Watney College Dubai benefits from the academic strength, recognitions, and educational partnerships of our main campus in London. The qualifications, accreditations, and institutional relationships established by Watney College UK strengthen our Dubai campus by supporting academic quality, professional standards, and international educational credibility.
               </p>
             </motion.div>
 
