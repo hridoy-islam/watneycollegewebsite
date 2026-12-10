@@ -584,7 +584,7 @@ export default function TuitionFeeRefundCompensationPolicyPage() {
               </p>
               <a
                 download="Tuition Refund & Compensation Policy.pdf"
-                href="/3.3 Tuition Refund & Compensation Policy.pdf"
+                href="/3.3-Tuition-Refund-Compensation-Policy.pdf"
                 className="inline-flex items-center gap-2 bg-watney-blue-primary hover:bg-watney-blue-dark text-white font-medium py-3 px-6 rounded-lg transition-colors"
               >
                 <Download className="w-4 h-4" />

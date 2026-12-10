@@ -362,7 +362,7 @@ export default function SafeguardingPreventPolicyPage() {
                 <span className="font-medium text-black">November 2026</span>
               </p>
               <a
-                href="/Safeguarding & Prevent Policy.pdf"
+                href="/Safeguarding-Prevent-Policy.pdf"
                 download="Safeguarding and Prevent Policy.pdf"
                 className="inline-flex items-center gap-2 bg-watney-blue-primary hover:bg-watney-blue-dark text-white font-medium py-3 px-6 rounded-lg transition-colors"
               >
