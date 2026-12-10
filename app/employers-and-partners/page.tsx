@@ -87,6 +87,19 @@ const affiliates = [
       "Care Square is a work placement and employer partner of Watney College, providing healthcare students with practical experience in supported living environments across East London.",
     logo: "/affiliates/caresquare.png",
     link: "https://caresquare.org.uk/",
+  }, {
+    name: "ICare Resource",
+    service:
+      "ICare Resource Limited delivers trusted homecare and supported living services, promoting independence, dignity, and personalised care across the UK.",
+    logo: "/affiliates/icaresourceltd.png",
+    link: "https://icareresourceltd.com/",
+  },
+  {
+    name: "Caremax Support Services Ltd",
+    service:
+      "Caremax Support Services Ltd provides specialist residential and supported living services for individuals with autism, epilepsy, mental health needs, and learning disabilities. ",
+    logo: "/affiliates/caremax_caring.png",
+    link: "https://caremaxsupport.co.uk/",
   },
   {
     name: "Medicare Link",
@@ -102,20 +115,7 @@ const affiliates = [
     logo: "/affiliates/everycare.png",
     link: "https://everycare.co.uk/romford/",
   },
-  {
-    name: "ICare Resource",
-    service:
-      "ICare Resource Limited delivers trusted homecare and supported living services, promoting independence, dignity, and personalised care across the UK.",
-    logo: "/affiliates/icaresourceltd.png",
-    link: "https://icareresourceltd.com/",
-  },
-  {
-    name: "Caremax Support Services Ltd",
-    service:
-      "Caremax Support Services Ltd provides specialist residential and supported living services for individuals with autism, epilepsy, mental health needs, and learning disabilities. ",
-    logo: "/affiliates/caremax_caring.png",
-    link: "https://caremaxsupport.co.uk/",
-  },
+ 
   {
     name: "Elizabeth Court Rest Home",
     service:
@@ -134,10 +134,13 @@ const affiliates = [
           <div className="absolute left-[322px] top-0 w-full h-full bg-[url('/pattern/p7.png')] bg-cover bg-center pointer-events-none rotate-0  z-10"></div>
           <div className="container mx-auto px-4 relative z-10 text-center">
             <Users className="w-16 h-16 text-watney-blue-primary mx-auto mb-6" />
-            <h1 className="text-5xl md:text-6xl font-black mb-6 text-black">
+            <div className="mb-6">
+
+            <h1 className="text-5xl md:text-6xl font-black mb-2 text-black">
               Building Futures Together with{" "}
-              <span className="text-watney-blue-primary">Watney College</span>
             </h1>
+              <span className="text-watney-blue-primary text-5xl md:text-6xl font-black ">Watney College</span>
+            </div>
             <p className="text-lg text-black leading-relaxed mx-auto">
               Partner with us to bridge education and industry. As a valued
               employer or partner, you’ll help shape the next generation of

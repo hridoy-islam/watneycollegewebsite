@@ -163,7 +163,7 @@ export default function CourseDetailPage() {
             <div className="relative bg-gradient-to-r from-primary to-primary/60 rounded-2xl overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-r from-purple-900/80 to-blue-900/80"></div>
               <div className="relative p-8 lg:p-12 flex items-center">
-                <div className="flex-1">
+                <div className="flex-1 mr-5">
                   <h2 className="text-2xl lg:text-3xl font-bold text-white mb-4">
                     {course.name || course.title}
                   </h2>

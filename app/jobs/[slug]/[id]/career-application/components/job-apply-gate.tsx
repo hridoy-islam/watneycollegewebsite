@@ -82,9 +82,8 @@ export default function JobApplyGate({ job, onBack }: JobApplyGateProps) {
             </CardHeader>
             <CardContent className="flex flex-col justify-between gap-6 p-6">
               <p className="text-sm text-black">
-                Sign in with the email address and password you registered with
-                and we will take you straight back to this application. If you
-                started it before, you will pick up from where you left off.
+                Sign in with your registered email and password to continue
+                your application where you left off.
               </p>
               <div className="space-y-3">
                 <Link href={`/login?redirect=${redirect}`} className="block">

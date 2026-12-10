@@ -225,7 +225,7 @@ export default function AboutPage() {
                         className="flex flex-col bg-white rounded-xl p-6 shadow-sm hover:shadow-md transition-all duration-300 w-full h-full"
                       >
                         {/* Logo */}
-                        <div className="mb-4 flex items-center justify-center">
+                        <div className="mb-4 flex h-28 items-center justify-center">
                           <div
                             className={`relative ${
                               acc.title === "ESB" ? "w-64 h-28" : "w-32 h-20"

@@ -522,7 +522,7 @@ export default function PreventDutyStatementPage() {
           >
             <Link
               href="/Safeguarding & Prevent Policy.pdf"
-              target="_blank"
+              download
               rel="noopener noreferrer"
               className="flex items-center text-center justify-center whitespace-normal h-auto"
             >

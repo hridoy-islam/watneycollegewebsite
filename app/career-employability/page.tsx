@@ -171,7 +171,7 @@ export default function CareerEmployabilityPage() {
                   <Button
                     size="lg"
                     variant="outline"
-                    className="border-gray-300 text-black hover:border-gray-500 bg-transparent"
+                    className=""
                   >
                     Speak to an advisor
                   </Button>
