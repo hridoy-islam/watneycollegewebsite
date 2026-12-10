@@ -341,7 +341,7 @@ export default function DataProtectionPolicyPage() {
               </p>
               <a
                 href="#"
-                className="inline-flex items-center gap-2 bg-watney-blue-primary hover:bg-watney-blue-dark text-white font-medium py-3 px-6 rounded-lg transition-colors"
+                className="inline-flex items-center gap-2 bg-watney-blue-primary hover:bg-watney-blue-dark text-white text-xs sm:text-sm font-medium py-3 px-6 rounded-lg transition-colors"
               >
                 <Download className="w-4 h-4" />
                 Download the full Data Protection Policy (PDF)

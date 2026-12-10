@@ -183,7 +183,7 @@ export default function AccessAndParticipationPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                     download={'Access and Participation Statement.pdf'}
-                    className="flex items-center text-center justify-center whitespace-normal h-auto"
+                    className="flex items-center text-center justify-center  text-[10px] sm:text-sm whitespace-normal h-auto"
                   >
                     Download the full Access and Participation Statement (PDF)
                     <ExternalLink className="w-5 h-5 ml-2 flex-shrink-0" />

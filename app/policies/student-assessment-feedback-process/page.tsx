@@ -464,7 +464,7 @@ export default function StudentAssessmentFeedbackPage() {
               <a
                 href="/2.5.12 Student Assessment Feedback Process.pdf"
                 download="Student Assessment Feedback Process.pdf"
-                className="inline-flex items-center gap-2 bg-watney-blue-primary hover:bg-watney-blue-dark text-white font-medium py-3 px-6 rounded-lg transition-colors"
+                className="inline-flex items-center gap-2 bg-watney-blue-primary hover:bg-watney-blue-dark text-white text-xs sm:text-sm font-medium py-3 px-6 rounded-lg transition-colors"
               >
                 <Download className="w-4 h-4" />
                 Download the full Student Assessment Feedback Process (PDF)

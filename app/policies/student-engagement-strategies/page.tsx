@@ -425,7 +425,7 @@ export default function StudentEngagementStrategyPage() {
               <a
                 href="/2.5.11. Student Engagement Strategy 2026.pdf"
                 download="Student Engagement Strategy 2026.pdf"
-                className="inline-flex items-center gap-2 bg-watney-blue-primary hover:bg-watney-blue-dark text-white font-medium py-3 px-6 rounded-lg transition-colors"
+                className="inline-flex items-center gap-2 bg-watney-blue-primary hover:bg-watney-blue-dark text-white text-xs sm:text-sm font-medium py-3 px-6 rounded-lg transition-colors"
               >
                 <Download className="w-4 h-4" />
                 Download the full Student Engagement Strategy (PDF)

@@ -358,7 +358,7 @@ export default function CourseChangeClosurePolicyPage() {
               <a
                 download="Course Changes and Closures Policy.pdf"
                 href="/3.8 Course Changes and Closures Policy.pdf"
-                className="inline-flex items-center gap-2 bg-watney-blue-primary hover:bg-watney-blue-dark text-white font-medium py-3 px-6 rounded-lg transition-colors"
+                className="inline-flex items-center gap-2 bg-watney-blue-primary hover:bg-watney-blue-dark text-white text-xs sm:text-sm font-medium py-3 px-6 rounded-lg transition-colors"
               >
                 <Download className="w-4 h-4" />
                 Download the full Course Change and Closure Policy (PDF)
