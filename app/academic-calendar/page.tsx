@@ -148,22 +148,22 @@ const sheets: { c: string; h: string; q: string; d: [string, ReactNode][]; t: [s
     c: "--c4",
     h: "Level 4 Diploma in Adult Care",
     q: "610/2969/5 · Ofqual regulated · Skills for Care approved",
-    d: [["Academic year", "2026–2027"], ["Intake", "October 2026"], ["Delivery days", <Blank key="b" />], ["Teaching weeks", "29"], ["Credits", "70"], ["GLH", "520"], ["TQT", "700 hours"], ["Weekly hours", "25"], ["Minimum age", "18"]],
+    d: [["Academic year", "2026–2027"], ["Intake", "October 2026"], ["Delivery days", "Monday and Thursday"], ["Teaching weeks", "29"], ["Credits", "70"], ["GLH", "560 hours"], ["TQT", "700 hours"], ["Weekly hours", "25"], ["Minimum age", "18"]],
     t: l4.map((x) => [x.t, x.name]),
   },
   {
     c: "--c3",
     h: "Level 3 Diploma in Adult Care",
     q: "610/7105/5 · Ofqual regulated · Skills for Care approved",
-    d: [["Academic year", "2026–2027"], ["Intake", "January 2027"], ["Delivery days", "Monday and Thursday"], ["Teaching weeks", "16"], ["Credits", "58"], ["GLH", "464"], ["TQT", "580 hours"], ["Weekly hours", "25"], ["Minimum age", "16"]],
+    d: [["Academic year", "2026–2027"], ["Intake", "January 2027"], ["Delivery days", "Monday and Thursday"], ["Teaching weeks", "16"], ["Credits", "58"], ["GLH", "464 hours"], ["TQT", "580 hours"], ["Weekly hours", "25"], ["Minimum age", "16"]],
     t: [["Term 1", "Weeks 1–8: Ways of Working to Positive Risk-Taking"], ["Term 2", "Weeks 9–16: Choice and Independence to Medication Administration"]],
   },
   {
     c: "--c2",
     h: "Level 2 Adult Social Care Certificate",
     q: "610/4009/5 · Ofqual regulated · Skills for Care approved",
-    d: [["Academic year", "2026–2027"], ["Intake", "January 2027"], ["Delivery days", "Tuesday and Friday"], ["Teaching weeks", "13"], ["Credits", "36"], ["GLH", "288"], ["TQT", "360 hours"], ["Weekly hours", "21"], ["Minimum age", "18"]],
-    t: [["Term 1", "Weeks 1–7: Foundation and Professional Practice"], ["Term 2", "Weeks 8–13: Professional Practice and Safety in Adult Care"]],
+    d: [["Academic year", "2026–2027"], ["Intake", "January 2027"], ["Delivery days", "Tuesday and Friday"], ["Teaching weeks", "13"], ["Credits", "36"], ["GLH", "288 hours"], ["TQT", "360 hours"], ["Weekly hours", "21"], ["Minimum age", "18"]],
+    t: [["Term 1", "Weeks 1–7: Foundations of Adult Care Practice"], ["Term 2", "Weeks 8–13: Professional Practice and Safety in Adult Care"]],
   },
 ];
 

@@ -179,10 +179,10 @@ export default function AccessAndParticipationPage() {
                   className="btn-watney-primary hover:btn-watney-primary/90 text-md sm:text-lg h-auto py-4 px-6 w-full sm:w-auto"
                 >
                   <Link
-                    href="/ACCESS-AND-PARTICIPATION-STATEMENT.pdf"
+                    href="/Access_and_Participation_Statement.pdf"
                     target="_blank"
+                    download
                     rel="noopener noreferrer"
-                    download={'Access and Participation Statement.pdf'}
                     className="flex items-center text-center justify-center  text-[10px] sm:text-sm whitespace-normal h-auto"
                   >
                     Download the full Access and Participation Statement (PDF)
